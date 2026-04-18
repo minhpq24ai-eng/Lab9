@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Blur-O-Matic app</string>
+    <string name="blur_image">Blur Image</string>
+    <string name="select_blur_amount">Select Blur Amount</string>
+    <string name="blur_lv_1">Little Blur</string>
+    <string name="blur_lv_2">Medium Blur</string>
+    <string name="blur_lv_3">Much Blur</string>
+    <string name="go">Go!</string>
+    <string name="cancel">Cancel</string>
+    <string name="see_file">See File</string>
+</resources>
